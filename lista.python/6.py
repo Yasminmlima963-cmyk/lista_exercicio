@@ -1,0 +1,27 @@
+operacao = input("Digite a operação (+, -, *, /): ")
+
+numero1 = float(input("Digite o primeiro número: "))
+numero2 = float(input("Digite o segundo número: "))
+
+if operacao == "+":
+    resultado = numero1 + numero2
+    print("Resultado:", resultado)
+
+elif operacao == "-":
+    resultado = numero1 - numero2
+    print("Resultado:", resultado)
+
+elif operacao == "*":
+    resultado = numero2 * numero2
+    print("Resultado:", resultado)
+
+elif operacao == "/":
+    if numero2 != 0:
+        resultado = numero1 / numero2
+        print("Resultado:", resultado)
+        
+    else:
+        print("Erro: Divisão por zero")
+
+else:
+    print("Operação inválida")
